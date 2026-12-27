@@ -1,0 +1,18 @@
+# Python 运行时缓存目录：执行导入时会自动生成，是编译中间产物，不该进仓库
+__pycache__/
+*.py[cod]
+
+# 编辑器配置目录：VSCode 的本地设置，跟项目无关
+.vscode/
+
+# 操作系统的杂项文件：Windows 缩略图缓存、macOS 的 .DS_Store
+Thumbs.db
+.DS_Store
+
+# 虚拟环境目录：以后用 venv 时会有几千个文件，绝不提交
+.venv/
+venv/
+
+# 环境变量文件：以后存 API Key 的地方，一旦提交等于把密钥公开
+.env
+*.env
